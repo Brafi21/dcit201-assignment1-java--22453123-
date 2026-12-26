@@ -2,7 +2,6 @@
 // Student ID: 22453123
 // Question 3:polymorphism
 
-
 public class Employee {
     private final String name, staffId;
     private final double monthlySalary;
