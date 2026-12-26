@@ -2,7 +2,6 @@
 // Student ID: 22453123
 // Question 3:polymorphism
 
-
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
